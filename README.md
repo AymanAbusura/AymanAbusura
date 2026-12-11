@@ -1,11 +1,5 @@
 <div align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Developer animation" />
-<div align="center">
-  <img
-    src="https://private-user-images.githubusercontent.com/74038190/240304586-d48893bd-0757-481c-8d7e-ba3e163feae7.png"
-    width="100"
-    alt="Developer animation"
-  />
-</div>
+
 # Hi, I'm Ayman Abusura 👋
 
 ### Full-Stack Developer | AI Engineer | Automation Specialist
