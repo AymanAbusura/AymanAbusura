@@ -6,7 +6,7 @@
 
 Building scalable web applications, AI-powered platforms, intelligent agents, and automation solutions.
 
-<p>
+<div align="center">
   <a href="https://telegram.me/ayman_abusura96">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
@@ -16,7 +16,7 @@ Building scalable web applications, AI-powered platforms, intelligent agents, an
   </a>
   &nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=AymanAbusura&style=for-the-badge&color=blue" alt="Profile views" />
-</p>
+</div>
 
 ---
 
