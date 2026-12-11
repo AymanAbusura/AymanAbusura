@@ -1,4 +1,5 @@
-<div align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Developer animation" />
+<div align="center">
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Developer animation" />
 
 # Hi, I'm Ayman Abusura 👋
 
@@ -6,7 +7,16 @@
 
 Building scalable web applications, AI-powered platforms, intelligent agents, and automation solutions.
 
-<p><a href="https://telegram.me/ayman_abusura96"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a><a href="https://aymanabusura.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a><img src="https://komarev.com/ghpvc/?username=AymanAbusura&style=for-the-badge&color=blue" alt="Profile views" /></p></div>
+<p>
+  <a href="https://telegram.me/ayman_abusura96">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://aymanabusura.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=AymanAbusura&style=for-the-badge&color=blue" alt="Profile views" />
+</p>
+</div>
 
 ---
 
