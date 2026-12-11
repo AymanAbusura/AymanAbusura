@@ -6,17 +6,7 @@
 
 Building scalable web applications, AI-powered platforms, intelligent agents, and automation solutions.
 
-<p>
-  <a href="https://telegram.me/ayman_abusura96">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://aymanabusura.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=AymanAbusura&style=for-the-badge&color=blue" alt="Profile views" />
-</p>
+<p><a href="https://telegram.me/ayman_abusura96"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a><a href="https://aymanabusura.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a><img src="https://komarev.com/ghpvc/?username=AymanAbusura&style=for-the-badge&color=blue" alt="Profile views" /></p></div>
 
 ---
 
